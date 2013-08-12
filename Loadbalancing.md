@@ -19,7 +19,9 @@ From cli
 `--loadbalancer:webIP <IP>`  
 From environment variables  
 `export loadbalancer__webIP=<IP>`
-7. Install the plugin
-8. Setup plugin config  
+
+# Pocketmine side setup
+1. Install the plugin
+2. Setup plugin config  
     Set the variables `serverAddress`, `serverPort`, `proxyAddress`, and `tokenSecret` from either environment variables or the config.yml  
     `server*` being the pocketmine server, and `tokenSecret` is pulled from the config.json on the proxy
