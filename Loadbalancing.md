@@ -25,3 +25,4 @@ From environment variables
 2. Setup plugin config  
     Set the variables `serverAddress`, `serverPort`, `proxyAddress`, and `tokenSecret` from either environment variables or the config.yml  
     `server*` being the pocketmine server, and `tokenSecret` is pulled from the config.json on the proxy
+idk
